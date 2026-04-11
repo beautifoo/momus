@@ -1,0 +1,21 @@
+# This file configures Lefthook, a Git hooks manager that helps automate tasks
+# during different stages of the Git workflow.
+#
+# Refer for explanation to following link:
+# https://lefthook.dev/configuration/
+
+pre-commit:
+  skip:
+    - merge
+    - rebase
+  commands:
+    check:
+      run: bun run check
+      stage_fixed: true
+    typecheck:
+      run: bun run typecheck
+
+commit-msg:
+  commands:
+    commitlint:
+      run: bunx commitlint --edit {1}
