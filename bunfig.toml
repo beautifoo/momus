@@ -1,0 +1,7 @@
+[install]
+
+# Only install exact versions of packages, not ranges or tags
+exact = true
+
+# Only install package versions published at least a week ago
+minimumReleaseAge = 604800 # seconds
