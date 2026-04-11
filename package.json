@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"type": "module",
 	"scripts": {
-		"build": "bun run scripts/build.mjs",
+		"build": "bun run scripts/build.ts",
 		"check": "biome check",
 		"check:write": "biome check --write",
 		"format": "biome format",

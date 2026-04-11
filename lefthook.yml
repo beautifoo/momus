@@ -10,7 +10,7 @@ pre-commit:
     - rebase
   commands:
     check:
-      run: bun run check
+      run: bun run check:write
       stage_fixed: true
     typecheck:
       run: bun run typecheck
