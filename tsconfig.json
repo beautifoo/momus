@@ -3,7 +3,8 @@
 		"allowJs": false,
 		"allowSyntheticDefaultImports": true,
 		"lib": ["ESNext", "DOM"],
-		"noEmit": true
+		"noEmit": true,
+		"types": ["webextension-polyfill"]
 	},
 	"extends": [
 		"@tsconfig/strictest/tsconfig.json",
