@@ -1,0 +1,12 @@
+{
+	"compilerOptions": {
+		"allowJs": false,
+		"allowSyntheticDefaultImports": true,
+		"lib": ["ESNext", "DOM"],
+		"noEmit": true
+	},
+	"extends": [
+		"@tsconfig/strictest/tsconfig.json",
+		"@tsconfig/bun/tsconfig.json"
+	]
+}
