@@ -25,7 +25,8 @@
 		"enabled": true,
 		"actions": {
 			"source": {
-				"organizeImports": "on"
+				"organizeImports": "on",
+				"useSortedInterfaceMembers": "on"
 			}
 		}
 	}
