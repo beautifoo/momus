@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quell Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Quell Settings</h1>
+      <p class="lead">Tune site coverage, severity behavior, and diagnostics for detection badges.</p>
+
+      <fieldset>
+        <legend>General</legend>
+        <p class="help">Master controls for extension behavior across all supported websites.</p>
+        <div class="row">
+          <input id="enabled" type="checkbox" />
+          <label for="enabled">Enable Quell on supported websites</label>
+        </div>
+        <div class="row">
+          <label for="sensitivity">Sensitivity</label>
+          <div class="range-wrap">
+            <input id="sensitivity" type="range" min="1" max="5" step="1" value="3" />
+            <output id="sensitivityValue" for="sensitivity">3 / 5</output>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Per-Site</legend>
+        <p class="help">Disable detection on individual sites without turning the extension off globally.</p>
+        <div class="row">
+          <input id="siteXEnabled" type="checkbox" />
+          <label for="siteXEnabled">Enable on X</label>
+        </div>
+        <div class="row">
+          <input id="siteRedditEnabled" type="checkbox" />
+          <label for="siteRedditEnabled">Enable on Reddit</label>
+        </div>
+        <div class="row">
+          <input id="siteYoutubeEnabled" type="checkbox" />
+          <label for="siteYoutubeEnabled">Enable on YouTube</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Severity Behavior</legend>
+        <p class="help">Choose which severities receive text highlighting. Badges are always shown.</p>
+        <div class="row">
+          <input id="highlightLow" type="checkbox" />
+          <label for="highlightLow">Highlight low severity</label>
+        </div>
+        <div class="row">
+          <input id="highlightMedium" type="checkbox" />
+          <label for="highlightMedium">Highlight medium severity</label>
+        </div>
+        <div class="row">
+          <input id="highlightHigh" type="checkbox" />
+          <label for="highlightHigh">Highlight high severity</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="preview">
+        <legend>Live Preview</legend>
+        <div class="controls row">
+          <label for="previewLevel">Preview level</label>
+          <select id="previewLevel">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <span id="previewBadge" data-level="medium">Likely AI-generated</span>
+        <p id="previewText">This level is currently highlighted.</p>
+      </fieldset>
+
+      <details>
+        <summary>Advanced</summary>
+        <p class="help">Diagnostics and scan cadence tuning for power users.</p>
+        <fieldset>
+          <legend>Diagnostics</legend>
+          <div class="row">
+            <input id="debugMode" type="checkbox" />
+            <label for="debugMode">Show score and signal reasons in badges/tooltips</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Scan Interval</legend>
+          <p class="help">How often Quell runs fallback scans when the page is visible.</p>
+          <div class="range-wrap">
+            <input id="scanIntervalMs" type="range" min="500" max="15000" step="100" value="3000" />
+            <output id="scanIntervalValue" for="scanIntervalMs">3000 ms</output>
+          </div>
+        </fieldset>
+      </details>
+
+      <div class="actions">
+        <button id="resetButton" type="button">Reset to defaults</button>
+      </div>
+
+      <div id="status" aria-live="polite"></div>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>
