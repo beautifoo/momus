@@ -1135,13 +1135,15 @@ const clearDecorations = () => {
 	document.querySelectorAll(`.${BADGE_CLASS}`).forEach((node) => {
 		node.remove();
 	});
-	document.querySelectorAll(`.${TEXT_CLASS}`).forEach((node) => {
-		node.classList.remove(TEXT_CLASS);
-		node.removeAttribute(MARK_ATTR);
-		node.removeAttribute(REASON_ATTR);
-		node.removeAttribute(SCORE_ATTR);
-		node.removeAttribute("title");
-	});
+	document
+		.querySelectorAll(`.${TEXT_CLASS}, [${REASON_ATTR}]`)
+		.forEach((node) => {
+			node.classList.remove(TEXT_CLASS);
+			node.removeAttribute(MARK_ATTR);
+			node.removeAttribute(REASON_ATTR);
+			node.removeAttribute(SCORE_ATTR);
+			node.removeAttribute("title");
+		});
 	state.records = new WeakMap();
 };
 
