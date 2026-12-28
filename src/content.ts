@@ -939,8 +939,6 @@ const analyzeText = (text: string, siteKey: SiteKey): AnalysisResult | null => {
 		level = DetectionLevel.Medium;
 	} else if (adjusted >= suspicious) {
 		level = DetectionLevel.Low;
-	} else if (qualifies) {
-		level = DetectionLevel.Low;
 	}
 
 	return {
