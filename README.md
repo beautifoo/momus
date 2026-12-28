@@ -4,9 +4,9 @@ A Chrome extension that detects likely AI-generated text on X, Reddit, and YouTu
 
 ## Features
 
-- Scans text on X, Reddit, and YouTube pages
+- Scans posts on X, and comments on Reddit and on YouTube video pages
 - Highlights content using detection levels: `low`, `medium`, `high`
-- Shows an inline badge and optional shading for high-confidence detections
+- Shows an inline badge, and shades the text (you can turn off the shading for each level)
 - Supports persistent settings via an options page
 - Built with TypeScript and bundled for Chrome MV3
 
@@ -41,7 +41,7 @@ bun run lint
 Format with Biome:
 
 ```bash
-bun run format
+bun run format:write
 ```
 
 Build the extension:
