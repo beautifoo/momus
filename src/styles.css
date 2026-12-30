@@ -73,7 +73,8 @@ shreddit-comment .momus-ai-comment-text {
 	margin-top: 4px;
 }
 
-article[data-testid="tweet"] .momus-ai-comment-text {
+article[data-testid="tweet"] .momus-ai-comment-text,
+[role="article"] > article .momus-ai-comment-text {
 	display: block;
 	margin-top: 6px;
 	padding-top: 8px;

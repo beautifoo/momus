@@ -461,10 +461,15 @@ const SITE_HANDLERS: SiteHandlers = {
 			return location.hostname === "x.com";
 		},
 		getEntries() {
-			return document.querySelectorAll('article[data-testid="tweet"]');
+			return document.querySelectorAll(
+				'article[data-testid="tweet"], [role="article"]',
+			);
 		},
 		extract(entry: Element) {
-			const textEl = entry.querySelector('[data-testid="tweetText"]');
+			// A quoted post is a nested article: its text belongs to another author.
+			const textEl = entry.querySelector(
+				'[data-testid="tweetText"], [dir="auto"][lang]:not(article article *)',
+			);
 			if (!textEl) return null;
 			const text = normalizeText(
 				(textEl as HTMLElement).innerText || textEl.textContent || "",
@@ -476,7 +481,8 @@ const SITE_HANDLERS: SiteHandlers = {
 			const authorRow =
 				entry.querySelector('[data-testid="User-Name"] a[role="link"] > div') ||
 				entry.querySelector('[data-testid="User-Name"] > div:first-child') ||
-				entry.querySelector('[data-testid="User-Name"]');
+				entry.querySelector('[data-testid="User-Name"]') ||
+				entry.querySelector("[data-anchor-to-hovered-child]")?.parentElement;
 			const anchorEl = (authorRow || timeLink || textEl) as Element;
 			return { text, textEl, anchorEl, dimTarget: entry };
 		},
