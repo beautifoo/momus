@@ -1,6 +1,6 @@
 # Quell
 
-A Chrome extension that detects likely AI-generated text on X, Reddit, and YouTube using heuristic patterns and detection-based highlighting.
+A Chrome and Firefox extension that detects likely AI-generated text on X, Reddit, and YouTube using heuristic patterns and detection-based highlighting.
 
 ## Features
 
@@ -8,7 +8,7 @@ A Chrome extension that detects likely AI-generated text on X, Reddit, and YouTu
 - Highlights content using detection levels: `low`, `medium`, `high`
 - Shows an inline badge, and shades the text (you can turn off the shading for each level)
 - Supports persistent settings via an options page
-- Built with TypeScript and bundled for Chrome MV3
+- Built with TypeScript and bundled for Manifest V3
 
 ## Technology
 
@@ -68,17 +68,25 @@ bun run hooks:install
 3. Click `Load unpacked`
 4. Select `dist/chrome`
 
+## Load the extension in Firefox
+
+1. Open `about:debugging#/runtime/this-firefox`
+2. Click `Load Temporary Add-on…`
+3. Select `dist/chrome/manifest.json`
+
+Firefox removes a temporary add-on when it closes.
+
 ## Project structure
 
 - `src/content.ts` — content script with detection logic and DOM injection
-- `src/background.ts` — service worker for settings/context menu integration
+- `src/background.ts` — background script for settings/context menu integration
 - `src/options.ts` — options page script
 - `src/options.html` — options page UI
 - `src/styles.css` — badge and highlight styles
 - `scripts/build.ts` — Bun-native build script for bundling and asset copy
-- `src/manifest.chrome.json` — Chrome MV3 manifest
+- `src/manifest.chrome.json` — MV3 manifest for Chrome and Firefox
 
 ## Notes
 
-- The project uses Bun as the package manager, but output is standard JavaScript for Chrome extension packaging.
-- The extension is currently targeted at Chrome; build outputs are placed in `dist/chrome`.
+- The project uses Bun as the package manager, but output is standard JavaScript for extension packaging.
+- Chrome (121 or later) and Firefox (140 or later) use the same build, which is placed in `dist/chrome`.
