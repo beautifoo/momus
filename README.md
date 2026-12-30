@@ -93,3 +93,9 @@ Firefox removes a temporary add-on when it closes.
 - Chrome (121 or later) and Firefox (140 or later) use the same build, which is placed in `dist/chrome`.
 - The icon shows Momus, from Vincenzo Cartari, *Le vere e nove imagini de gli dei delli antichi* (Padua, 1615). Biblioteca Nazionale Centrale di Roma copy, digitized by Google, via Internet Archive (`bub_gb_Hoi_2urekcAC`), Public Domain Mark 1.0.
 - The build includes [`webextension-polyfill`](https://github.com/mozilla/webextension-polyfill) by Mozilla, under the Mozilla Public License 2.0.
+
+## License
+
+Copyright (c) 2026 Lorenzo Pieri
+
+Momus is under the [Mozilla Public License 2.0](LICENSE).
