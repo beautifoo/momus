@@ -38,5 +38,9 @@ await copyFile(
 await copyFile(`${root}/src/options.html`, `${distChrome}/options.html`);
 await copyFile(`${root}/src/options.css`, `${distChrome}/options.css`);
 await copyFile(`${root}/src/styles.css`, `${distChrome}/styles.css`);
+for (const size of [16, 32, 48, 128]) {
+	const icon = `icons/icon-${size}.png`;
+	await copyFile(`${root}/src/${icon}`, `${distChrome}/${icon}`);
+}
 
 console.log("Built Chrome extension in dist/chrome");

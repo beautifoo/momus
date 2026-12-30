@@ -83,6 +83,7 @@ Firefox removes a temporary add-on when it closes.
 - `src/options.ts` — options page script
 - `src/options.html` — options page UI
 - `src/styles.css` — badge and highlight styles
+- `src/icons` — extension icons
 - `scripts/build.ts` — Bun-native build script for bundling and asset copy
 - `src/manifest.chrome.json` — MV3 manifest for Chrome and Firefox
 
@@ -90,3 +91,4 @@ Firefox removes a temporary add-on when it closes.
 
 - The project uses Bun as the package manager, but output is standard JavaScript for extension packaging.
 - Chrome (121 or later) and Firefox (140 or later) use the same build, which is placed in `dist/chrome`.
+- The icon shows Momus, from Vincenzo Cartari, *Le vere e nove imagini de gli dei delli antichi* (Padua, 1615). Biblioteca Nazionale Centrale di Roma copy, digitized by Google, via Internet Archive (`bub_gb_Hoi_2urekcAC`), Public Domain Mark 1.0.
