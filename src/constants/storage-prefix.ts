@@ -1,1 +1,1 @@
-export const STORAGE_PREFIX = "quell-ai-detector";
+export const STORAGE_PREFIX = "momus-ai-detector";

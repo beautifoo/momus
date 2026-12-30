@@ -171,7 +171,7 @@ const updatePreview = () => {
 	previewBadgeEl.textContent = levelLabel(level);
 
 	if (!enabledInput.checked) {
-		previewTextEl.textContent = "Quell is disabled globally.";
+		previewTextEl.textContent = "Momus is disabled globally.";
 	} else if (!highlighted) {
 		previewTextEl.textContent = "This level will show a badge only.";
 	} else {

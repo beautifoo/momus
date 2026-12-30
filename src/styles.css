@@ -1,4 +1,4 @@
-.quell-ai-comment-badge {
+.momus-ai-comment-badge {
 	display: inline-flex;
 	align-items: center;
 	gap: 0.35rem;
@@ -17,25 +17,25 @@
 	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
 }
 
-.quell-ai-comment-badge[data-level="low"] {
+.momus-ai-comment-badge[data-level="low"] {
 	background: rgba(245, 158, 11, 0.16);
 	border-color: rgba(245, 158, 11, 0.45);
 	color: rgb(146, 64, 14);
 }
 
-.quell-ai-comment-badge[data-level="medium"] {
+.momus-ai-comment-badge[data-level="medium"] {
 	background: rgba(249, 115, 22, 0.14);
 	border-color: rgba(249, 115, 22, 0.4);
 	color: rgb(154, 52, 18);
 }
 
-.quell-ai-comment-badge[data-level="high"] {
+.momus-ai-comment-badge[data-level="high"] {
 	background: rgba(239, 68, 68, 0.14);
 	border-color: rgba(239, 68, 68, 0.42);
 	color: rgb(153, 27, 27);
 }
 
-.quell-ai-comment-text {
+.momus-ai-comment-text {
 	border-radius: 12px;
 	transition:
 		background-color 120ms ease,
@@ -43,37 +43,37 @@
 		opacity 120ms ease;
 }
 
-.quell-ai-comment-text[data-ai-comment-level="low"] {
+.momus-ai-comment-text[data-ai-comment-level="low"] {
 	background: rgba(245, 158, 11, 0.08);
 }
 
-.quell-ai-comment-text[data-ai-comment-level="medium"] {
+.momus-ai-comment-text[data-ai-comment-level="medium"] {
 	background: rgba(249, 115, 22, 0.08);
 }
 
-.quell-ai-comment-text[data-ai-comment-level="high"] {
+.momus-ai-comment-text[data-ai-comment-level="high"] {
 	background: rgba(239, 68, 68, 0.09);
 }
 
-ytd-comment-view-model .quell-ai-comment-badge {
+ytd-comment-view-model .momus-ai-comment-badge {
 	margin-left: 0.4rem;
 }
 
-ytd-comment-view-model .quell-ai-comment-text {
+ytd-comment-view-model .momus-ai-comment-text {
 	display: block;
 	margin-top: 6px;
 	padding-top: 6px;
 	padding-bottom: 6px;
 }
 
-shreddit-comment .quell-ai-comment-text {
+shreddit-comment .momus-ai-comment-text {
 	display: block;
 	padding-top: 8px;
 	padding-bottom: 8px;
 	margin-top: 4px;
 }
 
-article[data-testid="tweet"] .quell-ai-comment-text {
+article[data-testid="tweet"] .momus-ai-comment-text {
 	display: block;
 	margin-top: 6px;
 	padding-top: 8px;
