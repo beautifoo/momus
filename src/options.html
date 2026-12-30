@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quell Settings</title>
+    <title>Momus Settings</title>
     <link rel="stylesheet" href="options.css" />
   </head>
   <body>
     <main class="card">
-      <h1>Quell Settings</h1>
+      <h1>Momus Settings</h1>
       <p class="lead">Tune site coverage, severity behavior, and diagnostics for detection badges.</p>
 
       <fieldset>
@@ -16,7 +16,7 @@
         <p class="help">Master controls for extension behavior across all supported websites.</p>
         <div class="row">
           <input id="enabled" type="checkbox" />
-          <label for="enabled">Enable Quell on supported websites</label>
+          <label for="enabled">Enable Momus on supported websites</label>
         </div>
         <div class="row">
           <label for="sensitivity">Sensitivity</label>
@@ -87,7 +87,7 @@
         </fieldset>
         <fieldset>
           <legend>Scan Interval</legend>
-          <p class="help">How often Quell runs fallback scans when the page is visible.</p>
+          <p class="help">How often Momus runs fallback scans when the page is visible.</p>
           <div class="range-wrap">
             <input id="scanIntervalMs" type="range" min="500" max="15000" step="100" value="3000" />
             <output id="scanIntervalValue" for="scanIntervalMs">3000 ms</output>

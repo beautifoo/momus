@@ -1,4 +1,4 @@
-# Quell
+# Momus
 
 A Chrome extension that detects likely AI-generated text on X, Reddit, and YouTube using heuristic patterns and detection-based highlighting.
 

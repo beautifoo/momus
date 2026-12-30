@@ -1,6 +1,6 @@
 {
 	"manifest_version": 3,
-	"name": "Quell - AI Detector",
+	"name": "Momus - AI Detector",
 	"description": "Detects likely AI-generated text on X, Reddit, and YouTube.",
 	"version": "0.1.0",
 	"permissions": ["storage", "contextMenus"],
