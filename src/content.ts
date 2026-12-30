@@ -1071,13 +1071,6 @@ const analyzeStructure = (
 		hits.push({ label: "essay-like polished comment", weight: 0.85 });
 	}
 
-	if (/[“”‘’]/.test(text)) {
-		hits.push({
-			label: "curly quotes/apostrophes in casual comment",
-			weight: 0.8,
-		});
-	}
-
 	if (/[\u{1F300}-\u{1FAFF}]/u.test(text)) {
 		hits.push({ label: "emoji-decorated writing", weight: 1.0 });
 	}
