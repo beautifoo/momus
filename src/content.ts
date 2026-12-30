@@ -12,8 +12,8 @@ import type { SiteHandlerExtracted } from "./types/site-handler-extracted";
 import type { SiteHandlers } from "./types/site-handlers";
 import type { SiteKey } from "./types/site-key";
 
-const BADGE_CLASS = "quell-ai-comment-badge";
-const TEXT_CLASS = "quell-ai-comment-text";
+const BADGE_CLASS = "momus-ai-comment-badge";
+const TEXT_CLASS = "momus-ai-comment-text";
 const MARK_ATTR = "data-ai-comment-level";
 const REASON_ATTR = "data-ai-comment-reasons";
 const SCORE_ATTR = "data-ai-comment-score";
@@ -646,7 +646,7 @@ const setupObservers = () => {
 	});
 
 	window.addEventListener("yt-navigate-finish", () => scheduleScan(120));
-	window.addEventListener("quell:urlchange", () => handleUrlChange());
+	window.addEventListener("momus:urlchange", () => handleUrlChange());
 
 	resetBackupTimer();
 };

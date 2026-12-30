@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "quell-extension",
+      "name": "momus-extension",
       "dependencies": {
         "es-toolkit": "1.45.1",
         "webextension-polyfill": "0.12.0",

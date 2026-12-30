@@ -16,10 +16,10 @@ const normalizeSensitivity = (value: unknown): Sensitivity => {
 };
 
 const MENU_IDS = {
-	toggleEnabled: "quell-toggle-enabled",
-	toggleDim: "quell-toggle-dim",
-	cycleSensitivity: "quell-cycle-sensitivity",
-	openOptions: "quell-open-options",
+	toggleEnabled: "momus-toggle-enabled",
+	toggleDim: "momus-toggle-dim",
+	cycleSensitivity: "momus-cycle-sensitivity",
+	openOptions: "momus-open-options",
 } as const;
 
 const readSettings = async (): Promise<BackgroundSettings> => ({
@@ -38,7 +38,7 @@ const createMenus = async (settings: BackgroundSettings) => {
 	await browser.contextMenus.removeAll();
 	browser.contextMenus.create({
 		id: MENU_IDS.toggleEnabled,
-		title: `${settings.enabled ? "Disable" : "Enable"} Quell`,
+		title: `${settings.enabled ? "Disable" : "Enable"} Momus`,
 		contexts: ["all"],
 	});
 	browser.contextMenus.create({
@@ -48,7 +48,7 @@ const createMenus = async (settings: BackgroundSettings) => {
 	});
 	browser.contextMenus.create({
 		id: MENU_IDS.openOptions,
-		title: "Open Quell settings",
+		title: "Open Momus settings",
 		contexts: ["action", "all"],
 	});
 };
@@ -88,7 +88,7 @@ browser.contextMenus.onClicked.addListener((info) => {
 storage.onChanged((changes) => {
 	if (changes.enabled) {
 		void browser.contextMenus.update(MENU_IDS.toggleEnabled, {
-			title: `${changes.enabled.newValue ? "Disable" : "Enable"} Quell`,
+			title: `${changes.enabled.newValue ? "Disable" : "Enable"} Momus`,
 		});
 	}
 
