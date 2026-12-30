@@ -14,7 +14,7 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"es-toolkit": "1.45.1",
+		"es-toolkit": "1.54.0",
 		"webextension-polyfill": "0.12.0"
 	},
 	"devDependencies": {
