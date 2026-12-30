@@ -461,10 +461,13 @@ const SITE_HANDLERS: SiteHandlers = {
 			return location.hostname === "x.com";
 		},
 		getEntries() {
-			return document.querySelectorAll('article[data-testid="tweet"]');
+			// A quoted post is a nested article: its text belongs to another author.
+			return document.querySelectorAll("article:not(article article)");
 		},
 		extract(entry: Element) {
-			const textEl = entry.querySelector('[data-testid="tweetText"]');
+			const textEl = entry.querySelector(
+				'[data-testid="tweetText"], [dir="auto"][lang]:not(article article *)',
+			);
 			if (!textEl) return null;
 			const text = normalizeText(
 				(textEl as HTMLElement).innerText || textEl.textContent || "",
@@ -476,7 +479,10 @@ const SITE_HANDLERS: SiteHandlers = {
 			const authorRow =
 				entry.querySelector('[data-testid="User-Name"] a[role="link"] > div') ||
 				entry.querySelector('[data-testid="User-Name"] > div:first-child') ||
-				entry.querySelector('[data-testid="User-Name"]');
+				entry.querySelector('[data-testid="User-Name"]') ||
+				// On a post's own page, buttons follow the author block.
+				entry.querySelector("[data-anchor-to-hovered-child]:has(+ div)") ||
+				entry.querySelector("[data-anchor-to-hovered-child]")?.parentElement;
 			const anchorEl = (authorRow || timeLink || textEl) as Element;
 			return { text, textEl, anchorEl, dimTarget: entry };
 		},
